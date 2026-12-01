@@ -12,7 +12,7 @@ jobs:
         with: { ref: tmp-yasin-audio }
       - run: |
           mkdir -p tmpaudio
-          curl -sSL -o tmpaudio/036.mp3 https://server9.mp3quran.net/omar_warsh/036.mp3
+          curl -sSL -o tmpaudio/018.mp3 https://server9.mp3quran.net/omar_warsh/018.mp3
           curl -sSL -o tmpaudio/reciters.json "https://www.mp3quran.net/api/v3/reciters?language=ar" || true
           python3 - <<'PY'
           import json,urllib.request
