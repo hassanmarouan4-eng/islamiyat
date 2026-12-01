@@ -1,0 +1,34 @@
+name: tmp-yasin-audio
+on:
+  push:
+    branches: [tmp-yasin-audio]
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: tmp-yasin-audio }
+      - run: |
+          mkdir -p tmpaudio
+          curl -sSL -o tmpaudio/036.mp3 https://server9.mp3quran.net/omar_warsh/036.mp3
+          curl -sSL -o tmpaudio/reciters.json "https://www.mp3quran.net/api/v3/reciters?language=ar" || true
+          python3 - <<'PY'
+          import json,urllib.request
+          d=json.load(open('tmpaudio/reciters.json'))
+          ids=[]
+          for r in d.get('reciters',[]):
+              for m in r.get('moshaf',[]):
+                  if 'omar_warsh' in m.get('server',''): ids.append(m['id'])
+          print(ids)
+          for i in ids:
+              for url in [f"https://www.mp3quran.net/api/v3/ayat_timing?surah=36&read={i}", f"https://mp3quran.net/api/v3/ayat_timing?surah=36&read={i}"]:
+                  try:
+                      t=urllib.request.urlopen(url,timeout=30).read()
+                      open(f'tmpaudio/timing_{i}.json','wb').write(t); break
+                  except Exception as e: print(url,e)
+          PY
+          ls -la tmpaudio
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add tmpaudio; git commit -m "tmp audio"; git push
