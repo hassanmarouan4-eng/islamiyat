@@ -13,13 +13,14 @@ jobs:
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           pip install -q openai-whisper
-          ffmpeg -v error -y -ss 540 -to 1010 -i tmpaudio/018.mp3 -ar 16000 -ac 1 clip.wav
+          curl -sSL -o tmpaudio/050.mp3 https://server9.mp3quran.net/omar_warsh/050.mp3
+          ffmpeg -v error -y -i tmpaudio/050.mp3 -ar 16000 -ac 1 clip.wav
           python3 - <<'PY'
           import whisper,json
           m=whisper.load_model("small")
           r=m.transcribe("clip.wav",language="ar",word_timestamps=True,condition_on_previous_text=False)
-          out=[{"s":round(s["start"]+540,2),"e":round(s["end"]+540,2),"t":s["text"],"w":[(round(w["start"]+540,2),round(w["end"]+540,2),w["word"]) for w in s.get("words",[])]} for s in r["segments"]]
-          json.dump(out,open("tmpaudio/kahf_asr.json","w"),ensure_ascii=False,indent=0)
+          out=[{"s":round(s["start"]+0,2),"e":round(s["end"]+0,2),"t":s["text"],"w":[(round(w["start"]+0,2),round(w["end"]+0,2),w["word"]) for w in s.get("words",[])]} for s in r["segments"]]
+          json.dump(out,open("tmpaudio/qaf_asr.json","w"),ensure_ascii=False,indent=0)
           PY
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add tmpaudio/kahf_asr.json; git commit -m "asr"; git push
+          git add tmpaudio/qaf_asr.json tmpaudio/050.mp3; git commit -m "asr"; git push
