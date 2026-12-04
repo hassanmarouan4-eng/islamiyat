@@ -7,23 +7,24 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    strategy:
-      matrix:
-        s: ['053','049','059','057']
     steps:
       - uses: actions/checkout@v4
         with: { ref: tmp-yasin-audio }
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           pip install -q openai-whisper
-          mkdir -p out && curl -sSL -o out/${{ matrix.s }}.mp3 https://server9.mp3quran.net/omar_warsh/${{ matrix.s }}.mp3
-          ffmpeg -v error -y -i out/${{ matrix.s }}.mp3 -ar 16000 -ac 1 clip.wav
-          python3 - <<'PY'
-          import whisper,json
+          mkdir -p out
+          for s in 053 049 059 057; do
+            curl -sSL -o out/$s.mp3 https://server9.mp3quran.net/omar_warsh/$s.mp3
+            ffmpeg -v error -y -i out/$s.mp3 -ar 16000 -ac 1 clip.wav
+            S=$s python3 - <<'PY'
+          import whisper,json,os
+          s=os.environ['S']
           m=whisper.load_model("small")
           r=m.transcribe("clip.wav",language="ar",word_timestamps=True,condition_on_previous_text=False)
-          out=[{"s":s["start"],"e":s["end"],"t":s["text"],"w":[(round(w["start"],2),round(w["end"],2),w["word"]) for w in s.get("words",[])]} for s in r["segments"]]
-          json.dump(out,open("out/${{ matrix.s }}_asr.json","w"),ensure_ascii=False)
+          out=[{"s":x["start"],"e":x["end"],"t":x["text"],"w":[(round(w["start"],2),round(w["end"],2),w["word"]) for w in x.get("words",[])]} for x in r["segments"]]
+          json.dump(out,open(f"out/{s}_asr.json","w"),ensure_ascii=False)
           PY
-      - uses: actions/upload-artifact@v4
-        with: { name: 'a${{ matrix.s }}', path: out }
+          done
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add out; git commit -m "asr 4"; git push
