@@ -1012,6 +1012,9 @@ export default {
     if (url.pathname === '/app.apk' || url.pathname === '/app') {
       return new Response(null, { status: 302, headers: { location: APP_APK_URL, 'cache-control': 'no-store' } });
     }
+    if (url.pathname === '/google0932f4c3452bbd1b.html') {
+      return new Response('google-site-verification: google0932f4c3452bbd1b.html', { headers: { 'content-type': 'text/html; charset=utf-8' } });
+    }
     if (url.pathname === '/ads.txt') {
       return new Response(ADS_TXT, { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
     }
