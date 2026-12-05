@@ -1,3 +1,4 @@
+import { sitePage, sitemap, homeLinks } from './site.js';
 // منصة دروسي — Cloudflare Worker (ملف واحد)
 // يحتاج: مخزن KV مربوط باسم DB. المتغيران ADMIN_PASSWORD و SECRET اختياريان.
 
@@ -986,7 +987,7 @@ function page(cfg) {
     + '<meta property="og:image" content="https://images.unsplash.com/photo-1616422840391-fa670d4b2ae7?auto=format&fit=crop&w=1200&h=630&q=70">'
     + '<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg" type="image/svg+xml">';
   const name = !s.name || s.name === 'منصة الإسلاميات' ? defaultCfg().site.name : s.name;
-  return head + APP_HTML.replace('<title>منصة دروسي</title>', '<title>' + e(name) + '</title>') + '</html>';
+  return head + APP_HTML.replace('<title>منصة دروسي</title>', '<title>' + e(name) + '</title>').replace('<footer id="foot"></footer>', homeLinks() + '<footer id="foot"></footer>') + '</html>';
 }
 
 const ICON_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><defs><linearGradient id="bmB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10B981"/><stop offset="1" stop-color="#047857"/></linearGradient><linearGradient id="bmP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FCD34D"/><stop offset="1" stop-color="#F97316"/></linearGradient></defs><rect width="48" height="48" rx="11" fill="#064E3B"/><path d="M21.5 10.5v12.4l10.4-6.2z" fill="url(#bmP)" stroke="url(#bmP)" stroke-width="2.6" stroke-linejoin="round"/><path d="M24 39c-4.6-2.6-10-3.4-16.5-2.6V25.6c6.5-.8 11.900 0 16.500 2.600z" fill="#34D399"/><path d="M24 39c4.600-2.600 10-3.400 16.500-2.600V25.600c-6.500-.8-11.900 0-16.500 2.600z" fill="url(#bmB)"/><circle cx="37.500" cy="10" r="3.200" fill="#F59E0B"/><circle cx="39" cy="8.800" r="2.700" fill="#064E3B"/></svg>';
@@ -1046,7 +1047,12 @@ export default {
       return new Response(JSON.stringify({ name: s.name, short_name: s.name.replace('منصة ', ''), lang: 'ar', dir: 'rtl', start_url: '/', display: 'standalone', background_color: '#F3F8F5', theme_color: '#064E3B', icons: [{ src: '/icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }] }), { headers: { 'content-type': 'application/manifest+json; charset=utf-8' } });
     }
     if (url.pathname === '/icon.svg') return new Response(ICON_SVG, { headers: { 'content-type': 'image/svg+xml', 'cache-control': 'public, max-age=86400' } });
-    if (url.pathname === '/robots.txt') return new Response('User-agent: *\nDisallow: /api/\n', { headers: { 'content-type': 'text/plain' } });
+    if (url.pathname === '/robots.txt') return new Response('User-agent: *\nDisallow: /api/\n\nSitemap: ' + url.origin + '/sitemap.xml\n', { headers: { 'content-type': 'text/plain' } });
+    if (url.pathname === '/sitemap.xml') return new Response(sitemap(url.origin), { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
+    if (request.method === 'GET') {
+      const sp = sitePage(url.pathname, url.origin, ADSENSE_CLIENT);
+      if (sp) return new Response(sp, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=600' } });
+    }
 
     return new Response(page(cfg), { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache' } });
   }
