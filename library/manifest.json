@@ -197,202 +197,6 @@
    "size": 12299
   },
   {
-   "id": "fr1ac-s1-01-f",
-   "title": "Fiche pédagogique – Leçon 1 : Le conte : les étapes du récit et le passé simple",
-   "desc": "Fiche pédagogique (déroulement, activités, évaluation) — Français, 1ère année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1ac",
-   "lesson": "Le conte : les étapes du récit et le passé simple",
-   "semester": 1,
-   "free": false,
-   "file": "fr1ac/fr1ac-s1-01-fiche.docx",
-   "fileName": "Français 1AC - S1 - L01 - Le conte, les étapes du récit et le passé simple - Fiche pédagogique.docx",
-   "size": 13518
-  },
-  {
-   "id": "fr1ac-s1-02-f",
-   "title": "Fiche pédagogique – Leçon 2 : Comprendre un conte : les personnages",
-   "desc": "Fiche pédagogique (déroulement, activités, évaluation) — Français, 1ère année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1ac",
-   "lesson": "Comprendre un conte : les personnages",
-   "semester": 1,
-   "free": false,
-   "file": "fr1ac/fr1ac-s1-02-fiche.docx",
-   "fileName": "Français 1AC - S1 - L02 - Les personnages du conte - Fiche pédagogique.docx",
-   "size": 13434
-  },
-  {
-   "id": "fr1ac-s1-03-f",
-   "title": "Fiche pédagogique – Leçon 3 : Le verbe : groupes, temps et personnes",
-   "desc": "Fiche pédagogique (déroulement, activités, évaluation) — Français, 1ère année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1ac",
-   "lesson": "Le verbe : groupes, temps et personnes",
-   "semester": 1,
-   "free": false,
-   "file": "fr1ac/fr1ac-s1-03-fiche.docx",
-   "fileName": "Français 1AC - S1 - L03 - Le verbe - groupes, temps et personnes - Fiche pédagogique.docx",
-   "size": 12941
-  },
-  {
-   "id": "fr1ac-s1-04-f",
-   "title": "Fiche pédagogique – Leçon 4 : Le passé composé",
-   "desc": "Fiche pédagogique (déroulement, activités, évaluation) — Français, 1ère année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1ac",
-   "lesson": "Le passé composé",
-   "semester": 1,
-   "free": false,
-   "file": "fr1ac/fr1ac-s1-04-fiche.docx",
-   "fileName": "Français 1AC - S1 - L04 - Le passé composé - Fiche pédagogique.docx",
-   "size": 12966
-  },
-  {
-   "id": "fr1ac-s1-05-f",
-   "title": "Fiche pédagogique – Leçon 5 : Les temps du récit : l’imparfait et le passé simple",
-   "desc": "Fiche pédagogique (déroulement, activités, évaluation) — Français, 1ère année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1ac",
-   "lesson": "Les temps du récit : l’imparfait et le passé simple",
-   "semester": 1,
-   "free": false,
-   "file": "fr1ac/fr1ac-s1-05-fiche.docx",
-   "fileName": "Français 1AC - S1 - L05 - L'imparfait et le passé simple - Fiche pédagogique.docx",
-   "size": 13025
-  },
-  {
-   "id": "fr1ac-s1-06-f",
-   "title": "Fiche pédagogique – Leçon 6 : Le passé simple des verbes fréquents du 3e groupe",
-   "desc": "Fiche pédagogique (déroulement, activités, évaluation) — Français, 1ère année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1ac",
-   "lesson": "Le passé simple des verbes fréquents du 3e groupe",
-   "semester": 1,
-   "free": false,
-   "file": "fr1ac/fr1ac-s1-06-fiche.docx",
-   "fileName": "Français 1AC - S1 - L06 - Le passé simple des verbes irréguliers - Fiche pédagogique.docx",
-   "size": 12949
-  },
-  {
-   "id": "fr1ac-s1-07-f",
-   "title": "Fiche pédagogique – Leçon 7 : Les connecteurs de temps et les reprises dans le récit",
-   "desc": "Fiche pédagogique (déroulement, activités, évaluation) — Français, 1ère année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1ac",
-   "lesson": "Les connecteurs de temps et les reprises dans le récit",
-   "semester": 1,
-   "free": false,
-   "file": "fr1ac/fr1ac-s1-07-fiche.docx",
-   "fileName": "Français 1AC - S1 - L07 - Les connecteurs dans le récit - Fiche pédagogique.docx",
-   "size": 12984
-  },
-  {
-   "id": "fr1ac-s1-08-f",
-   "title": "Fiche pédagogique – Leçon 8 : Le vocabulaire du conte merveilleux",
-   "desc": "Fiche pédagogique (déroulement, activités, évaluation) — Français, 1ère année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1ac",
-   "lesson": "Le vocabulaire du conte merveilleux",
-   "semester": 1,
-   "free": false,
-   "file": "fr1ac/fr1ac-s1-08-fiche.docx",
-   "fileName": "Français 1AC - S1 - L08 - Le lexique du merveilleux - Fiche pédagogique.docx",
-   "size": 13007
-  },
-  {
-   "id": "fr1ac-s1-09-f",
-   "title": "Fiche pédagogique – Leçon 9 : Comprendre une fable : « Le Corbeau et le Renard »",
-   "desc": "Fiche pédagogique (déroulement, activités, évaluation) — Français, 1ère année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1ac",
-   "lesson": "Comprendre une fable : « Le Corbeau et le Renard »",
-   "semester": 1,
-   "free": false,
-   "file": "fr1ac/fr1ac-s1-09-fiche.docx",
-   "fileName": "Français 1AC - S1 - L09 - Comprendre une fable - Fiche pédagogique.docx",
-   "size": 13408
-  },
-  {
-   "id": "fr1ac-s1-10-f",
-   "title": "Fiche pédagogique – Leçon 10 : Les compléments du verbe : COD et COI",
-   "desc": "Fiche pédagogique (déroulement, activités, évaluation) — Français, 1ère année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1ac",
-   "lesson": "Les compléments du verbe : COD et COI",
-   "semester": 1,
-   "free": false,
-   "file": "fr1ac/fr1ac-s1-10-fiche.docx",
-   "fileName": "Français 1AC - S1 - L10 - Les compléments COD et COI - Fiche pédagogique.docx",
-   "size": 12810
-  },
-  {
-   "id": "fr1ac-s1-11-f",
-   "title": "Fiche pédagogique – Leçon 11 : Les compléments circonstanciels de temps, de lieu et de manière",
-   "desc": "Fiche pédagogique (déroulement, activités, évaluation) — Français, 1ère année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1ac",
-   "lesson": "Les compléments circonstanciels de temps, de lieu et de manière",
-   "semester": 1,
-   "free": false,
-   "file": "fr1ac/fr1ac-s1-11-fiche.docx",
-   "fileName": "Français 1AC - S1 - L11 - Les compléments circonstanciels - Fiche pédagogique.docx",
-   "size": 12846
-  },
-  {
-   "id": "fr1ac-s1-12-f",
-   "title": "Fiche pédagogique – Leçon 12 : Écrire un dialogue dans un conte",
-   "desc": "Fiche pédagogique (déroulement, activités, évaluation) — Français, 1ère année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1ac",
-   "lesson": "Écrire un dialogue dans un conte",
-   "semester": 1,
-   "free": false,
-   "file": "fr1ac/fr1ac-s1-12-fiche.docx",
-   "fileName": "Français 1AC - S1 - L12 - Écrire un dialogue dans un récit - Fiche pédagogique.docx",
-   "size": 13035
-  },
-  {
-   "id": "fr1ac-s1-13-f",
-   "title": "Fiche pédagogique – Leçon 13 : Décrire un personnage du conte : le portrait",
-   "desc": "Fiche pédagogique (déroulement, activités, évaluation) — Français, 1ère année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1ac",
-   "lesson": "Décrire un personnage du conte : le portrait",
-   "semester": 1,
-   "free": false,
-   "file": "fr1ac/fr1ac-s1-13-fiche.docx",
-   "fileName": "Français 1AC - S1 - L13 - Le portrait d'un personnage - Fiche pédagogique.docx",
-   "size": 12993
-  },
-  {
-   "id": "fr1ac-s1-14-f",
-   "title": "Fiche pédagogique – Leçon 14 : Production écrite : rédiger un conte complet",
-   "desc": "Fiche pédagogique (déroulement, activités, évaluation) — Français, 1ère année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1ac",
-   "lesson": "Production écrite : rédiger un conte complet",
-   "semester": 1,
-   "free": false,
-   "file": "fr1ac/fr1ac-s1-14-fiche.docx",
-   "fileName": "Français 1AC - S1 - L14 - Production écrite - rédiger un conte - Fiche pédagogique.docx",
-   "size": 13079
-  },
-  {
    "id": "pc1ac-s1-01",
    "title": "Leçon 1 : L’eau dans la nature : le cycle et l’utilisation de l’eau",
    "desc": "Résumé de cours illustré avec exercices corrigés — Physique-Chimie, 1ère année du collège, semestre 1.",
@@ -2913,34 +2717,6 @@
    "size": 12095
   },
   {
-   "id": "fr2ac-s1-01-f",
-   "title": "Fiche pédagogique – Leçon 1 : Le récit d’aventure : caractéristiques",
-   "desc": "Fiche pédagogique — Français, 2ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "2ac",
-   "lesson": "Le récit d’aventure : caractéristiques",
-   "semester": 1,
-   "free": false,
-   "file": "fr2ac/fr2ac-s1-01-f.docx",
-   "fileName": "Français 2AC - S1 - L01 - Le récit d'aventure - Fiche pédagogique.docx",
-   "size": 12696
-  },
-  {
-   "id": "fr2ac-s1-02-f",
-   "title": "Fiche pédagogique – Leçon 2 : Les types de phrases",
-   "desc": "Fiche pédagogique — Français, 2ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "2ac",
-   "lesson": "Les types de phrases",
-   "semester": 1,
-   "free": false,
-   "file": "fr2ac/fr2ac-s1-02-f.docx",
-   "fileName": "Français 2AC - S1 - L02 - Types de phrases - Fiche pédagogique.docx",
-   "size": 12462
-  },
-  {
    "id": "fr2ac-s1-02",
    "title": "Leçon 2 : Les types de phrases",
    "desc": "Résumé de cours avec exercices corrigés — Français, 2ème année du collège, semestre 1.",
@@ -2955,20 +2731,6 @@
    "size": 11847
   },
   {
-   "id": "fr2ac-s1-03-f",
-   "title": "Fiche pédagogique – Leçon 3 : La forme affirmative et la forme négative",
-   "desc": "Fiche pédagogique — Français, 2ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "2ac",
-   "lesson": "La forme affirmative et la forme négative",
-   "semester": 1,
-   "free": false,
-   "file": "fr2ac/fr2ac-s1-03-f.docx",
-   "fileName": "Français 2AC - S1 - L03 - La forme négative - Fiche pédagogique.docx",
-   "size": 12529
-  },
-  {
    "id": "fr2ac-s1-03",
    "title": "Leçon 3 : La forme affirmative et la forme négative",
    "desc": "Résumé de cours avec exercices corrigés — Français, 2ème année du collège, semestre 1.",
@@ -2981,20 +2743,6 @@
    "file": "fr2ac/fr2ac-s1-03.docx",
    "fileName": "Français 2AC - S1 - L03 - La forme négative - Résumé.docx",
    "size": 11957
-  },
-  {
-   "id": "fr2ac-s1-04-f",
-   "title": "Fiche pédagogique – Leçon 4 : La phrase simple et la phrase complexe : juxtaposition et coordination",
-   "desc": "Fiche pédagogique — Français, 2ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "2ac",
-   "lesson": "La phrase simple et la phrase complexe : juxtaposition et coordination",
-   "semester": 1,
-   "free": false,
-   "file": "fr2ac/fr2ac-s1-04-f.docx",
-   "fileName": "Français 2AC - S1 - L04 - Phrase simple et phrase complexe - Fiche pédagogique.docx",
-   "size": 12607
   },
   {
    "id": "fr2ac-s1-04",
@@ -3025,34 +2773,6 @@
    "size": 11878
   },
   {
-   "id": "fr2ac-s1-05-f",
-   "title": "Fiche pédagogique – Leçon 5 : La proposition subordonnée relative",
-   "desc": "Fiche pédagogique — Français, 2ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "2ac",
-   "lesson": "La proposition subordonnée relative",
-   "semester": 1,
-   "free": false,
-   "file": "fr2ac/fr2ac-s1-05-f.docx",
-   "fileName": "Français 2AC - S1 - L05 - La subordonnée relative - Fiche pédagogique.docx",
-   "size": 12569
-  },
-  {
-   "id": "fr2ac-s1-06-f",
-   "title": "Fiche pédagogique – Leçon 6 : Le futur simple de l’indicatif",
-   "desc": "Fiche pédagogique — Français, 2ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "2ac",
-   "lesson": "Le futur simple de l’indicatif",
-   "semester": 1,
-   "free": false,
-   "file": "fr2ac/fr2ac-s1-06-f.docx",
-   "fileName": "Français 2AC - S1 - L06 - Le futur simple - Fiche pédagogique.docx",
-   "size": 12556
-  },
-  {
    "id": "fr2ac-s1-06",
    "title": "Leçon 6 : Le futur simple de l’indicatif",
    "desc": "Résumé de cours avec exercices corrigés — Français, 2ème année du collège, semestre 1.",
@@ -3081,20 +2801,6 @@
    "size": 11868
   },
   {
-   "id": "fr2ac-s1-07-f",
-   "title": "Fiche pédagogique – Leçon 7 : Le conditionnel présent",
-   "desc": "Fiche pédagogique — Français, 2ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "2ac",
-   "lesson": "Le conditionnel présent",
-   "semester": 1,
-   "free": false,
-   "file": "fr2ac/fr2ac-s1-07-f.docx",
-   "fileName": "Français 2AC - S1 - L07 - Le conditionnel présent - Fiche pédagogique.docx",
-   "size": 12516
-  },
-  {
    "id": "fr2ac-s1-08",
    "title": "Leçon 8 : Le discours direct et le discours indirect",
    "desc": "Résumé de cours avec exercices corrigés — Français, 2ème année du collège, semestre 1.",
@@ -3107,20 +2813,6 @@
    "file": "fr2ac/fr2ac-s1-08.docx",
    "fileName": "Français 2AC - S1 - L08 - Discours direct et indirect - Résumé.docx",
    "size": 11794
-  },
-  {
-   "id": "fr2ac-s1-08-f",
-   "title": "Fiche pédagogique – Leçon 8 : Le discours direct et le discours indirect",
-   "desc": "Fiche pédagogique — Français, 2ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "2ac",
-   "lesson": "Le discours direct et le discours indirect",
-   "semester": 1,
-   "free": false,
-   "file": "fr2ac/fr2ac-s1-08-f.docx",
-   "fileName": "Français 2AC - S1 - L08 - Discours direct et indirect - Fiche pédagogique.docx",
-   "size": 12550
   },
   {
    "id": "fr2ac-s1-09",
@@ -3137,20 +2829,6 @@
    "size": 11563
   },
   {
-   "id": "fr2ac-s1-09-f",
-   "title": "Fiche pédagogique – Leçon 9 : L’accord du participe passé",
-   "desc": "Fiche pédagogique — Français, 2ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "2ac",
-   "lesson": "L’accord du participe passé",
-   "semester": 1,
-   "free": false,
-   "file": "fr2ac/fr2ac-s1-09-f.docx",
-   "fileName": "Français 2AC - S1 - L09 - Accord du participe passé - Fiche pédagogique.docx",
-   "size": 12459
-  },
-  {
    "id": "fr2ac-s1-10",
    "title": "Leçon 10 : La description d’un lieu dans le récit",
    "desc": "Résumé de cours avec exercices corrigés — Français, 2ème année du collège, semestre 1.",
@@ -3165,20 +2843,6 @@
    "size": 11846
   },
   {
-   "id": "fr2ac-s1-10-f",
-   "title": "Fiche pédagogique – Leçon 10 : La description d’un lieu dans le récit",
-   "desc": "Fiche pédagogique — Français, 2ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "2ac",
-   "lesson": "La description d’un lieu dans le récit",
-   "semester": 1,
-   "free": false,
-   "file": "fr2ac/fr2ac-s1-10-f.docx",
-   "fileName": "Français 2AC - S1 - L10 - La description dans le récit - Fiche pédagogique.docx",
-   "size": 12594
-  },
-  {
    "id": "fr2ac-s1-11",
    "title": "Leçon 11 : Les connecteurs logiques : cause, conséquence, opposition",
    "desc": "Résumé de cours avec exercices corrigés — Français, 2ème année du collège, semestre 1.",
@@ -3191,34 +2855,6 @@
    "file": "fr2ac/fr2ac-s1-11.docx",
    "fileName": "Français 2AC - S1 - L11 - Les connecteurs logiques - Résumé.docx",
    "size": 11600
-  },
-  {
-   "id": "fr2ac-s1-11-f",
-   "title": "Fiche pédagogique – Leçon 11 : Les connecteurs logiques : cause, conséquence, opposition",
-   "desc": "Fiche pédagogique — Français, 2ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "2ac",
-   "lesson": "Les connecteurs logiques : cause, conséquence, opposition",
-   "semester": 1,
-   "free": false,
-   "file": "fr2ac/fr2ac-s1-11-f.docx",
-   "fileName": "Français 2AC - S1 - L11 - Les connecteurs logiques - Fiche pédagogique.docx",
-   "size": 12525
-  },
-  {
-   "id": "fr2ac-s1-12-f",
-   "title": "Fiche pédagogique – Leçon 12 : Production écrite : rédiger un récit d’aventure",
-   "desc": "Fiche pédagogique — Français, 2ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "2ac",
-   "lesson": "Production écrite : rédiger un récit d’aventure",
-   "semester": 1,
-   "free": false,
-   "file": "fr2ac/fr2ac-s1-12-f.docx",
-   "fileName": "Français 2AC - S1 - L12 - Production écrite - récit d'aventure - Fiche pédagogique.docx",
-   "size": 12489
   },
   {
    "id": "fr2ac-s1-12",
@@ -4775,20 +4411,6 @@
    "size": 11781
   },
   {
-   "id": "fr3ac-s1-01-f",
-   "title": "Fiche pédagogique – Leçon 1 : La nouvelle réaliste : caractéristiques",
-   "desc": "Fiche pédagogique — Français, 3ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "3ac",
-   "lesson": "La nouvelle réaliste : caractéristiques",
-   "semester": 1,
-   "free": false,
-   "file": "fr3ac/fr3ac-s1-01-f.docx",
-   "fileName": "Français 3AC - S1 - L01 - La nouvelle réaliste - Fiche pédagogique.docx",
-   "size": 12718
-  },
-  {
    "id": "fr3ac-s1-01",
    "title": "Leçon 1 : La nouvelle réaliste : caractéristiques",
    "desc": "Résumé de cours avec exercices corrigés — Français, 3ème année du collège, semestre 1.",
@@ -4817,20 +4439,6 @@
    "size": 12047
   },
   {
-   "id": "fr3ac-s1-02-f",
-   "title": "Fiche pédagogique – Leçon 2 : La voix active et la voix passive",
-   "desc": "Fiche pédagogique — Français, 3ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "3ac",
-   "lesson": "La voix active et la voix passive",
-   "semester": 1,
-   "free": false,
-   "file": "fr3ac/fr3ac-s1-02-f.docx",
-   "fileName": "Français 3AC - S1 - L02 - La voix passive - Fiche pédagogique.docx",
-   "size": 12516
-  },
-  {
    "id": "fr3ac-s1-03",
    "title": "Leçon 3 : La proposition subordonnée complétive",
    "desc": "Résumé de cours avec exercices corrigés — Français, 3ème année du collège, semestre 1.",
@@ -4845,34 +4453,6 @@
    "size": 11886
   },
   {
-   "id": "fr3ac-s1-03-f",
-   "title": "Fiche pédagogique – Leçon 3 : La proposition subordonnée complétive",
-   "desc": "Fiche pédagogique — Français, 3ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "3ac",
-   "lesson": "La proposition subordonnée complétive",
-   "semester": 1,
-   "free": false,
-   "file": "fr3ac/fr3ac-s1-03-f.docx",
-   "fileName": "Français 3AC - S1 - L03 - La subordonnée complétive - Fiche pédagogique.docx",
-   "size": 12620
-  },
-  {
-   "id": "fr3ac-s1-04-f",
-   "title": "Fiche pédagogique – Leçon 4 : La proposition subordonnée circonstancielle de temps",
-   "desc": "Fiche pédagogique — Français, 3ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "3ac",
-   "lesson": "La proposition subordonnée circonstancielle de temps",
-   "semester": 1,
-   "free": false,
-   "file": "fr3ac/fr3ac-s1-04-f.docx",
-   "fileName": "Français 3AC - S1 - L04 - La subordonnée de temps - Fiche pédagogique.docx",
-   "size": 12554
-  },
-  {
    "id": "fr3ac-s1-04",
    "title": "Leçon 4 : La proposition subordonnée circonstancielle de temps",
    "desc": "Résumé de cours avec exercices corrigés — Français, 3ème année du collège, semestre 1.",
@@ -4885,20 +4465,6 @@
    "file": "fr3ac/fr3ac-s1-04.docx",
    "fileName": "Français 3AC - S1 - L04 - La subordonnée de temps - Résumé.docx",
    "size": 11771
-  },
-  {
-   "id": "fr3ac-s1-05-f",
-   "title": "Fiche pédagogique – Leçon 5 : Les subordonnées de cause et de conséquence",
-   "desc": "Fiche pédagogique — Français, 3ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "3ac",
-   "lesson": "Les subordonnées de cause et de conséquence",
-   "semester": 1,
-   "free": false,
-   "file": "fr3ac/fr3ac-s1-05-f.docx",
-   "fileName": "Français 3AC - S1 - L05 - Cause et conséquence - Fiche pédagogique.docx",
-   "size": 12568
   },
   {
    "id": "fr3ac-s1-05",
@@ -4929,20 +4495,6 @@
    "size": 11678
   },
   {
-   "id": "fr3ac-s1-06-f",
-   "title": "Fiche pédagogique – Leçon 6 : La proposition subordonnée de but",
-   "desc": "Fiche pédagogique — Français, 3ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "3ac",
-   "lesson": "La proposition subordonnée de but",
-   "semester": 1,
-   "free": false,
-   "file": "fr3ac/fr3ac-s1-06-f.docx",
-   "fileName": "Français 3AC - S1 - L06 - La subordonnée de but - Fiche pédagogique.docx",
-   "size": 12509
-  },
-  {
    "id": "fr3ac-s1-07",
    "title": "Leçon 7 : Le subjonctif présent",
    "desc": "Résumé de cours avec exercices corrigés — Français, 3ème année du collège, semestre 1.",
@@ -4955,34 +4507,6 @@
    "file": "fr3ac/fr3ac-s1-07.docx",
    "fileName": "Français 3AC - S1 - L07 - Le subjonctif présent - Résumé.docx",
    "size": 12192
-  },
-  {
-   "id": "fr3ac-s1-07-f",
-   "title": "Fiche pédagogique – Leçon 7 : Le subjonctif présent",
-   "desc": "Fiche pédagogique — Français, 3ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "3ac",
-   "lesson": "Le subjonctif présent",
-   "semester": 1,
-   "free": false,
-   "file": "fr3ac/fr3ac-s1-07-f.docx",
-   "fileName": "Français 3AC - S1 - L07 - Le subjonctif présent - Fiche pédagogique.docx",
-   "size": 12536
-  },
-  {
-   "id": "fr3ac-s1-08-f",
-   "title": "Fiche pédagogique – Leçon 8 : Le texte argumentatif : thèse et arguments",
-   "desc": "Fiche pédagogique — Français, 3ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "3ac",
-   "lesson": "Le texte argumentatif : thèse et arguments",
-   "semester": 1,
-   "free": false,
-   "file": "fr3ac/fr3ac-s1-08-f.docx",
-   "fileName": "Français 3AC - S1 - L08 - Le texte argumentatif - Fiche pédagogique.docx",
-   "size": 12662
   },
   {
    "id": "fr3ac-s1-08",
@@ -5013,20 +4537,6 @@
    "size": 11786
   },
   {
-   "id": "fr3ac-s1-09-f",
-   "title": "Fiche pédagogique – Leçon 9 : Les connecteurs logiques",
-   "desc": "Fiche pédagogique — Français, 3ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "3ac",
-   "lesson": "Les connecteurs logiques",
-   "semester": 1,
-   "free": false,
-   "file": "fr3ac/fr3ac-s1-09-f.docx",
-   "fileName": "Français 3AC - S1 - L09 - Les connecteurs logiques - Fiche pédagogique.docx",
-   "size": 12553
-  },
-  {
    "id": "fr3ac-s1-10",
    "title": "Leçon 10 : Production écrite : rédiger un texte argumentatif",
    "desc": "Résumé de cours avec exercices corrigés — Français, 3ème année du collège, semestre 1.",
@@ -5039,20 +4549,6 @@
    "file": "fr3ac/fr3ac-s1-10.docx",
    "fileName": "Français 3AC - S1 - L10 - Écrire un texte argumentatif - Résumé.docx",
    "size": 11919
-  },
-  {
-   "id": "fr3ac-s1-10-f",
-   "title": "Fiche pédagogique – Leçon 10 : Production écrite : rédiger un texte argumentatif",
-   "desc": "Fiche pédagogique — Français, 3ème année du collège, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "3ac",
-   "lesson": "Production écrite : rédiger un texte argumentatif",
-   "semester": 1,
-   "free": false,
-   "file": "fr3ac/fr3ac-s1-10-f.docx",
-   "fileName": "Français 3AC - S1 - L10 - Écrire un texte argumentatif - Fiche pédagogique.docx",
-   "size": 12606
   },
   {
    "id": "en3ac-s1-01-f",
@@ -6539,20 +6035,6 @@
    "size": 12362
   },
   {
-   "id": "frtc-s1-01-f",
-   "title": "Fiche pédagogique – Leçon 1 : Le conte : définition et caractéristiques",
-   "desc": "Fiche pédagogique — Français, Tronc commun, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Le conte : définition et caractéristiques",
-   "semester": 1,
-   "free": false,
-   "file": "frtc/frtc-s1-01-f.docx",
-   "fileName": "Français TC - S1 - L01 - Le conte - Fiche pédagogique.docx",
-   "size": 12698
-  },
-  {
    "id": "frtc-s1-01",
    "title": "Leçon 1 : Le conte : définition et caractéristiques",
    "desc": "Résumé de cours avec exercices corrigés — Français, Tronc commun, semestre 1.",
@@ -6581,34 +6063,6 @@
    "size": 12043
   },
   {
-   "id": "frtc-s1-02-f",
-   "title": "Fiche pédagogique – Leçon 2 : Le schéma narratif et le schéma actantiel",
-   "desc": "Fiche pédagogique — Français, Tronc commun, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Le schéma narratif et le schéma actantiel",
-   "semester": 1,
-   "free": false,
-   "file": "frtc/frtc-s1-02-f.docx",
-   "fileName": "Français TC - S1 - L02 - Schéma narratif et actantiel - Fiche pédagogique.docx",
-   "size": 12665
-  },
-  {
-   "id": "frtc-s1-03-f",
-   "title": "Fiche pédagogique – Leçon 3 : La nouvelle réaliste : Maupassant, « La Parure »",
-   "desc": "Fiche pédagogique — Français, Tronc commun, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "La nouvelle réaliste : Maupassant, « La Parure »",
-   "semester": 1,
-   "free": false,
-   "file": "frtc/frtc-s1-03-f.docx",
-   "fileName": "Français TC - S1 - L03 - La nouvelle réaliste - Fiche pédagogique.docx",
-   "size": 12738
-  },
-  {
    "id": "frtc-s1-03",
    "title": "Leçon 3 : La nouvelle réaliste : Maupassant, « La Parure »",
    "desc": "Résumé de cours avec exercices corrigés — Français, Tronc commun, semestre 1.",
@@ -6621,20 +6075,6 @@
    "file": "frtc/frtc-s1-03.docx",
    "fileName": "Français TC - S1 - L03 - La nouvelle réaliste - Résumé.docx",
    "size": 12058
-  },
-  {
-   "id": "frtc-s1-04-f",
-   "title": "Fiche pédagogique – Leçon 4 : Les temps du récit : passé simple, imparfait, plus-que-parfait",
-   "desc": "Fiche pédagogique — Français, Tronc commun, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Les temps du récit : passé simple, imparfait, plus-que-parfait",
-   "semester": 1,
-   "free": false,
-   "file": "frtc/frtc-s1-04-f.docx",
-   "fileName": "Français TC - S1 - L04 - Les temps du récit - Fiche pédagogique.docx",
-   "size": 12605
   },
   {
    "id": "frtc-s1-04",
@@ -6665,34 +6105,6 @@
    "size": 11756
   },
   {
-   "id": "frtc-s1-05-f",
-   "title": "Fiche pédagogique – Leçon 5 : Le portrait du personnage",
-   "desc": "Fiche pédagogique — Français, Tronc commun, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Le portrait du personnage",
-   "semester": 1,
-   "free": false,
-   "file": "frtc/frtc-s1-05-f.docx",
-   "fileName": "Français TC - S1 - L05 - Le portrait - Fiche pédagogique.docx",
-   "size": 12683
-  },
-  {
-   "id": "frtc-s1-06-f",
-   "title": "Fiche pédagogique – Leçon 6 : Le discours direct et le discours indirect",
-   "desc": "Fiche pédagogique — Français, Tronc commun, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Le discours direct et le discours indirect",
-   "semester": 1,
-   "free": false,
-   "file": "frtc/frtc-s1-06-f.docx",
-   "fileName": "Français TC - S1 - L06 - Le discours rapporté - Fiche pédagogique.docx",
-   "size": 12476
-  },
-  {
    "id": "frtc-s1-06",
    "title": "Leçon 6 : Le discours direct et le discours indirect",
    "desc": "Résumé de cours avec exercices corrigés — Français, Tronc commun, semestre 1.",
@@ -6705,20 +6117,6 @@
    "file": "frtc/frtc-s1-06.docx",
    "fileName": "Français TC - S1 - L06 - Le discours rapporté - Résumé.docx",
    "size": 11751
-  },
-  {
-   "id": "frtc-s1-07-f",
-   "title": "Fiche pédagogique – Leçon 7 : Les figures de style",
-   "desc": "Fiche pédagogique — Français, Tronc commun, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Les figures de style",
-   "semester": 1,
-   "free": false,
-   "file": "frtc/frtc-s1-07-f.docx",
-   "fileName": "Français TC - S1 - L07 - Les figures de style - Fiche pédagogique.docx",
-   "size": 12569
   },
   {
    "id": "frtc-s1-07",
@@ -6747,20 +6145,6 @@
    "file": "frtc/frtc-s1-08.docx",
    "fileName": "Français TC - S1 - L08 - Écrire la suite d'un récit - Résumé.docx",
    "size": 11803
-  },
-  {
-   "id": "frtc-s1-08-f",
-   "title": "Fiche pédagogique – Leçon 8 : Production écrite : rédiger la suite d’un récit",
-   "desc": "Fiche pédagogique — Français, Tronc commun, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Production écrite : rédiger la suite d’un récit",
-   "semester": 1,
-   "free": false,
-   "file": "frtc/frtc-s1-08-f.docx",
-   "fileName": "Français TC - S1 - L08 - Écrire la suite d'un récit - Fiche pédagogique.docx",
-   "size": 12542
   },
   {
    "id": "entc-s1-01-f",
@@ -7743,20 +7127,6 @@
    "size": 11859
   },
   {
-   "id": "fr1bac-s1-01-f",
-   "title": "Fiche pédagogique – Leçon 1 : La Boîte à merveilles d’Ahmed Sefrioui : présentation de l’œuvre",
-   "desc": "Fiche pédagogique — Français, 1ère année Bac — Lettres et sciences humaines, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "La Boîte à merveilles d’Ahmed Sefrioui : présentation de l’œuvre",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bac/fr1bac-s1-01-f.docx",
-   "fileName": "Français 1BAC Lettres - S1 - L01 - La Boîte à merveilles - présentation - Fiche pédagogique.docx",
-   "size": 12676
-  },
-  {
    "id": "fr1bac-s1-01",
    "title": "Leçon 1 : La Boîte à merveilles d’Ahmed Sefrioui : présentation de l’œuvre",
    "desc": "Résumé de cours avec exercices corrigés — Français, 1ère année Bac — Lettres et sciences humaines, semestre 1.",
@@ -7783,34 +7153,6 @@
    "file": "fr1bac/fr1bac-s1-02.docx",
    "fileName": "Français 1BAC Lettres - S1 - L02 - L'autobiographie - Résumé.docx",
    "size": 11999
-  },
-  {
-   "id": "fr1bac-s1-02-f",
-   "title": "Fiche pédagogique – Leçon 2 : Le genre autobiographique",
-   "desc": "Fiche pédagogique — Français, 1ère année Bac — Lettres et sciences humaines, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "Le genre autobiographique",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bac/fr1bac-s1-02-f.docx",
-   "fileName": "Français 1BAC Lettres - S1 - L02 - L'autobiographie - Fiche pédagogique.docx",
-   "size": 12550
-  },
-  {
-   "id": "fr1bac-s1-03-f",
-   "title": "Fiche pédagogique – Leçon 3 : La Boîte à merveilles : personnages et thèmes",
-   "desc": "Fiche pédagogique — Français, 1ère année Bac — Lettres et sciences humaines, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "La Boîte à merveilles : personnages et thèmes",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bac/fr1bac-s1-03-f.docx",
-   "fileName": "Français 1BAC Lettres - S1 - L03 - Personnages et thèmes - Fiche pédagogique.docx",
-   "size": 12650
   },
   {
    "id": "fr1bac-s1-03",
@@ -7841,20 +7183,6 @@
    "size": 11896
   },
   {
-   "id": "fr1bac-s1-04-f",
-   "title": "Fiche pédagogique – Leçon 4 : Méthodologie : répondre aux questions sur un extrait",
-   "desc": "Fiche pédagogique — Français, 1ère année Bac — Lettres et sciences humaines, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "Méthodologie : répondre aux questions sur un extrait",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bac/fr1bac-s1-04-f.docx",
-   "fileName": "Français 1BAC Lettres - S1 - L04 - Méthodologie : le questionnaire - Fiche pédagogique.docx",
-   "size": 12560
-  },
-  {
    "id": "fr1bac-s1-05",
    "title": "Leçon 5 : Antigone de Jean Anouilh : présentation et résumé",
    "desc": "Résumé de cours avec exercices corrigés — Français, 1ère année Bac — Lettres et sciences humaines, semestre 1.",
@@ -7869,20 +7197,6 @@
    "size": 12010
   },
   {
-   "id": "fr1bac-s1-05-f",
-   "title": "Fiche pédagogique – Leçon 5 : Antigone de Jean Anouilh : présentation et résumé",
-   "desc": "Fiche pédagogique — Français, 1ère année Bac — Lettres et sciences humaines, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "Antigone de Jean Anouilh : présentation et résumé",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bac/fr1bac-s1-05-f.docx",
-   "fileName": "Français 1BAC Lettres - S1 - L05 - Antigone - présentation - Fiche pédagogique.docx",
-   "size": 12638
-  },
-  {
    "id": "fr1bac-s1-06",
    "title": "Leçon 6 : Le texte théâtral et la tragédie",
    "desc": "Résumé de cours avec exercices corrigés — Français, 1ère année Bac — Lettres et sciences humaines, semestre 1.",
@@ -7895,34 +7209,6 @@
    "file": "fr1bac/fr1bac-s1-06.docx",
    "fileName": "Français 1BAC Lettres - S1 - L06 - Le genre théâtral et la tragédie - Résumé.docx",
    "size": 12142
-  },
-  {
-   "id": "fr1bac-s1-06-f",
-   "title": "Fiche pédagogique – Leçon 6 : Le texte théâtral et la tragédie",
-   "desc": "Fiche pédagogique — Français, 1ère année Bac — Lettres et sciences humaines, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "Le texte théâtral et la tragédie",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bac/fr1bac-s1-06-f.docx",
-   "fileName": "Français 1BAC Lettres - S1 - L06 - Le genre théâtral et la tragédie - Fiche pédagogique.docx",
-   "size": 12525
-  },
-  {
-   "id": "fr1bac-s1-07-f",
-   "title": "Fiche pédagogique – Leçon 7 : Antigone face à Créon : le conflit tragique",
-   "desc": "Fiche pédagogique — Français, 1ère année Bac — Lettres et sciences humaines, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "Antigone face à Créon : le conflit tragique",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bac/fr1bac-s1-07-f.docx",
-   "fileName": "Français 1BAC Lettres - S1 - L07 - Antigone et Créon : le conflit - Fiche pédagogique.docx",
-   "size": 12619
   },
   {
    "id": "fr1bac-s1-07",
@@ -7951,20 +7237,6 @@
    "file": "fr1bac/fr1bac-s1-08.docx",
    "fileName": "Français 1BAC Lettres - S1 - L08 - Production : le texte argumentatif - Résumé.docx",
    "size": 11817
-  },
-  {
-   "id": "fr1bac-s1-08-f",
-   "title": "Fiche pédagogique – Leçon 8 : Production écrite : rédiger un texte argumentatif (sujet de réflexion)",
-   "desc": "Fiche pédagogique — Français, 1ère année Bac — Lettres et sciences humaines, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "Production écrite : rédiger un texte argumentatif (sujet de réflexion)",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bac/fr1bac-s1-08-f.docx",
-   "fileName": "Français 1BAC Lettres - S1 - L08 - Production : le texte argumentatif - Fiche pédagogique.docx",
-   "size": 12587
   },
   {
    "id": "math1bac-s1-01",
@@ -17055,20 +16327,6 @@
    "size": 166466
   },
   {
-   "id": "frtcq-01-f",
-   "title": "TC • Fiche pédagogique – Le texte narratif : « Le voyageur de la dernière heure »",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Le texte narratif : « Le voyageur de la dernière heure »",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-01-f.pdf",
-   "fileName": "Français TC - 01 - Le texte narratif  Le voyageur de la dernière heure - Fiche pédagogique.pdf",
-   "size": 160735
-  },
-  {
    "id": "frtcq-01-w",
    "title": "TC • Fiche d'activités – Le texte narratif : « Le voyageur de la dernière heure »",
    "desc": "Fiche d'activités — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
@@ -17095,20 +16353,6 @@
    "file": "frtcq/frtcq-02.pdf",
    "fileName": "Français TC - 02 - Le texte descriptif  La médina au lever du jour - Fiche de synthèse.pdf",
    "size": 165964
-  },
-  {
-   "id": "frtcq-02-f",
-   "title": "TC • Fiche pédagogique – Le texte descriptif : « La médina au lever du jour »",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Le texte descriptif : « La médina au lever du jour »",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-02-f.pdf",
-   "fileName": "Français TC - 02 - Le texte descriptif  La médina au lever du jour - Fiche pédagogique.pdf",
-   "size": 159332
   },
   {
    "id": "frtcq-02-w",
@@ -17139,20 +16383,6 @@
    "size": 165970
   },
   {
-   "id": "frtcq-03-f",
-   "title": "TC • Fiche pédagogique – Le texte argumentatif : « Faut-il interdire le téléphone au lycée ? »",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Le texte argumentatif : « Faut-il interdire le téléphone au lycée ? »",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-03-f.pdf",
-   "fileName": "Français TC - 03 - Le texte argumentatif  Faut-il interdire le téléphone au - Fiche pédagogique.pdf",
-   "size": 160267
-  },
-  {
    "id": "frtcq-03-w",
    "title": "TC • Fiche d'activités – Le texte argumentatif : « Faut-il interdire le téléphone au lycée ? »",
    "desc": "Fiche d'activités — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
@@ -17179,20 +16409,6 @@
    "file": "frtcq/frtcq-04.pdf",
    "fileName": "Français TC - 04 - Le texte explicatif  Pourquoi les dattes poussent-elles d - Fiche de synthèse.pdf",
    "size": 164797
-  },
-  {
-   "id": "frtcq-04-f",
-   "title": "TC • Fiche pédagogique – Le texte explicatif : « Pourquoi les dattes poussent-elles dans les oasis ? »",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Le texte explicatif : « Pourquoi les dattes poussent-elles dans les oasis ? »",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-04-f.pdf",
-   "fileName": "Français TC - 04 - Le texte explicatif  Pourquoi les dattes poussent-elles d - Fiche pédagogique.pdf",
-   "size": 160757
   },
   {
    "id": "frtcq-04-w",
@@ -17223,20 +16439,6 @@
    "size": 181222
   },
   {
-   "id": "frtcq-05-f",
-   "title": "TC • Fiche pédagogique – Présentation de la nouvelle « La Ficelle » : l'auteur, l'œuvre, le réalisme",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 2 : La nouvelle réaliste — « La Ficelle » de Maupassant, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Présentation de la nouvelle « La Ficelle » : l'auteur, l'œuvre, le réalisme",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-05-f.pdf",
-   "fileName": "Français TC - 05 - Présentation de la nouvelle La Ficelle  l'auteur, l'œuv - Fiche pédagogique.pdf",
-   "size": 162793
-  },
-  {
    "id": "frtcq-05-w",
    "title": "TC • Fiche d'activités – Présentation de la nouvelle « La Ficelle » : l'auteur, l'œuvre, le réalisme",
    "desc": "Fiche d'activités — Français, Tronc commun (toutes filières), Module 2 : La nouvelle réaliste — « La Ficelle » de Maupassant, semestre 1.",
@@ -17263,20 +16465,6 @@
    "file": "frtcq/frtcq-06.pdf",
    "fileName": "Français TC - 06 - La Ficelle  l'incipit — le marché de Goderville - Fiche de synthèse.pdf",
    "size": 171028
-  },
-  {
-   "id": "frtcq-06-f",
-   "title": "TC • Fiche pédagogique – « La Ficelle » : l'incipit — le marché de Goderville",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 2 : La nouvelle réaliste — « La Ficelle » de Maupassant, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "« La Ficelle » : l'incipit — le marché de Goderville",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-06-f.pdf",
-   "fileName": "Français TC - 06 - La Ficelle  l'incipit — le marché de Goderville - Fiche pédagogique.pdf",
-   "size": 162226
   },
   {
    "id": "frtcq-06-w",
@@ -17307,20 +16495,6 @@
    "size": 166252
   },
   {
-   "id": "frtcq-07-f",
-   "title": "TC • Fiche pédagogique – « La Ficelle » : l'accusation chez le maire",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 2 : La nouvelle réaliste — « La Ficelle » de Maupassant, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "« La Ficelle » : l'accusation chez le maire",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-07-f.pdf",
-   "fileName": "Français TC - 07 - La Ficelle  l'accusation chez le maire - Fiche pédagogique.pdf",
-   "size": 161391
-  },
-  {
    "id": "frtcq-07-w",
    "title": "TC • Fiche d'activités – « La Ficelle » : l'accusation chez le maire",
    "desc": "Fiche d'activités — Français, Tronc commun (toutes filières), Module 2 : La nouvelle réaliste — « La Ficelle » de Maupassant, semestre 1.",
@@ -17347,20 +16521,6 @@
    "file": "frtcq/frtcq-08.pdf",
    "fileName": "Français TC - 08 - La Ficelle  le dénouement — la mort de maître Hauchecor - Fiche de synthèse.pdf",
    "size": 166468
-  },
-  {
-   "id": "frtcq-08-f",
-   "title": "TC • Fiche pédagogique – « La Ficelle » : le dénouement — la mort de maître Hauchecorne",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 2 : La nouvelle réaliste — « La Ficelle » de Maupassant, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "« La Ficelle » : le dénouement — la mort de maître Hauchecorne",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-08-f.pdf",
-   "fileName": "Français TC - 08 - La Ficelle  le dénouement — la mort de maître Hauchecor - Fiche pédagogique.pdf",
-   "size": 160786
   },
   {
    "id": "frtcq-08-w",
@@ -17391,20 +16551,6 @@
    "size": 174559
   },
   {
-   "id": "frtcq-11-f",
-   "title": "TC • Fiche pédagogique – Les types et les formes de phrases",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Les types et les formes de phrases",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-11-f.pdf",
-   "fileName": "Français TC - 11 - Les types et les formes de phrases - Fiche pédagogique.pdf",
-   "size": 161401
-  },
-  {
    "id": "frtcq-11-w",
    "title": "TC • Fiche d'activités – Les types et les formes de phrases",
    "desc": "Fiche d'activités — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
@@ -17431,20 +16577,6 @@
    "file": "frtcq/frtcq-12.pdf",
    "fileName": "Français TC - 12 - La phrase simple et la phrase complexe - Fiche de synthèse.pdf",
    "size": 170778
-  },
-  {
-   "id": "frtcq-12-f",
-   "title": "TC • Fiche pédagogique – La phrase simple et la phrase complexe",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "La phrase simple et la phrase complexe",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-12-f.pdf",
-   "fileName": "Français TC - 12 - La phrase simple et la phrase complexe - Fiche pédagogique.pdf",
-   "size": 161359
   },
   {
    "id": "frtcq-12-w",
@@ -17475,20 +16607,6 @@
    "size": 177496
   },
   {
-   "id": "frtcq-13-f",
-   "title": "TC • Fiche pédagogique – Les temps du récit et leurs valeurs",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Les temps du récit et leurs valeurs",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-13-f.pdf",
-   "fileName": "Français TC - 13 - Les temps du récit et leurs valeurs - Fiche pédagogique.pdf",
-   "size": 159491
-  },
-  {
    "id": "frtcq-13-w",
    "title": "TC • Fiche d'activités – Les temps du récit et leurs valeurs",
    "desc": "Fiche d'activités — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
@@ -17515,20 +16633,6 @@
    "file": "frtcq/frtcq-14.pdf",
    "fileName": "Français TC - 14 - Les connecteurs logiques et les indicateurs spatio-temporels - Fiche de synthèse.pdf",
    "size": 160948
-  },
-  {
-   "id": "frtcq-14-f",
-   "title": "TC • Fiche pédagogique – Les connecteurs logiques et les indicateurs spatio-temporels",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Les connecteurs logiques et les indicateurs spatio-temporels",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-14-f.pdf",
-   "fileName": "Français TC - 14 - Les connecteurs logiques et les indicateurs spatio-temporels - Fiche pédagogique.pdf",
-   "size": 160735
   },
   {
    "id": "frtcq-14-w",
@@ -17559,20 +16663,6 @@
    "size": 183130
   },
   {
-   "id": "frtcq-15-f",
-   "title": "TC • Fiche pédagogique – Les expansions du nom (adjectif, complément du nom, relative)",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 2 : La nouvelle réaliste — « La Ficelle » de Maupassant, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Les expansions du nom (adjectif, complément du nom, relative)",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-15-f.pdf",
-   "fileName": "Français TC - 15 - Les expansions du nom (adjectif, complément du nom, relative - Fiche pédagogique.pdf",
-   "size": 173507
-  },
-  {
    "id": "frtcq-15-w",
    "title": "TC • Fiche d'activités – Les expansions du nom (adjectif, complément du nom, relative)",
    "desc": "Fiche d'activités — Français, Tronc commun (toutes filières), Module 2 : La nouvelle réaliste — « La Ficelle » de Maupassant, semestre 1.",
@@ -17599,20 +16689,6 @@
    "file": "frtcq/frtcq-16.pdf",
    "fileName": "Français TC - 16 - La comparaison et la métaphore - Fiche de synthèse.pdf",
    "size": 178740
-  },
-  {
-   "id": "frtcq-16-f",
-   "title": "TC • Fiche pédagogique – La comparaison et la métaphore",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 2 : La nouvelle réaliste — « La Ficelle » de Maupassant, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "La comparaison et la métaphore",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-16-f.pdf",
-   "fileName": "Français TC - 16 - La comparaison et la métaphore - Fiche pédagogique.pdf",
-   "size": 167852
   },
   {
    "id": "frtcq-16-w",
@@ -17643,20 +16719,6 @@
    "size": 172703
   },
   {
-   "id": "frtcq-21-f",
-   "title": "TC • Fiche pédagogique – Insérer une description dans un récit",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Insérer une description dans un récit",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-21-f.pdf",
-   "fileName": "Français TC - 21 - Insérer une description dans un récit - Fiche pédagogique.pdf",
-   "size": 157604
-  },
-  {
    "id": "frtcq-21-w",
    "title": "TC • Fiche d'activités – Insérer une description dans un récit",
    "desc": "Fiche d'activités — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
@@ -17683,20 +16745,6 @@
    "file": "frtcq/frtcq-22.pdf",
    "fileName": "Français TC - 22 - Exprimer et justifier son opinion - Fiche de synthèse.pdf",
    "size": 164797
-  },
-  {
-   "id": "frtcq-22-f",
-   "title": "TC • Fiche pédagogique – Exprimer et justifier son opinion",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 1 : Mise à niveau — la typologie des textes, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Exprimer et justifier son opinion",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-22-f.pdf",
-   "fileName": "Français TC - 22 - Exprimer et justifier son opinion - Fiche pédagogique.pdf",
-   "size": 157175
   },
   {
    "id": "frtcq-22-w",
@@ -17727,20 +16775,6 @@
    "size": 167070
   },
   {
-   "id": "frtcq-23-f",
-   "title": "TC • Fiche pédagogique – Faire le portrait d'un personnage",
-   "desc": "Fiche pédagogique — Français, Tronc commun (toutes filières), Module 2 : La nouvelle réaliste — « La Ficelle » de Maupassant, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "tc",
-   "lesson": "Faire le portrait d'un personnage",
-   "semester": 1,
-   "free": false,
-   "file": "frtcq/frtcq-23-f.pdf",
-   "fileName": "Français TC - 23 - Faire le portrait d'un personnage - Fiche pédagogique.pdf",
-   "size": 157215
-  },
-  {
    "id": "frtcq-23-w",
    "title": "TC • Fiche d'activités – Faire le portrait d'un personnage",
    "desc": "Fiche d'activités — Français, Tronc commun (toutes filières), Module 2 : La nouvelle réaliste — « La Ficelle » de Maupassant, semestre 1.",
@@ -17767,20 +16801,6 @@
    "file": "fr1bq/fr1bq-01.pdf",
    "fileName": "Français 1BAC - 01 - Présentation de La Boîte à merveilles  auteur, contexte - Fiche de synthèse.pdf",
    "size": 187460
-  },
-  {
-   "id": "fr1bq-01-f",
-   "title": "1BAC • Fiche pédagogique – Présentation de « La Boîte à merveilles » : auteur, contexte, genre",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 1 : Le récit autobiographique — « La Boîte à merveilles » d'Ahmed Sefrioui, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "Présentation de « La Boîte à merveilles » : auteur, contexte, genre",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-01-f.pdf",
-   "fileName": "Français 1BAC - 01 - Présentation de La Boîte à merveilles  auteur, contexte - Fiche pédagogique.pdf",
-   "size": 164289
   },
   {
    "id": "fr1bq-01-w",
@@ -17811,20 +16831,6 @@
    "size": 179839
   },
   {
-   "id": "fr1bq-02-f",
-   "title": "1BAC • Fiche pédagogique – « La Boîte à merveilles » : l'incipit (chapitre I)",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 1 : Le récit autobiographique — « La Boîte à merveilles » d'Ahmed Sefrioui, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "« La Boîte à merveilles » : l'incipit (chapitre I)",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-02-f.pdf",
-   "fileName": "Français 1BAC - 02 - La Boîte à merveilles  l'incipit (chapitre I) - Fiche pédagogique.pdf",
-   "size": 163774
-  },
-  {
    "id": "fr1bq-02-w",
    "title": "1BAC • Fiche d'activités – « La Boîte à merveilles » : l'incipit (chapitre I)",
    "desc": "Fiche d'activités — Français, 1re année du Baccalauréat (toutes filières), Module 1 : Le récit autobiographique — « La Boîte à merveilles » d'Ahmed Sefrioui, semestre 1.",
@@ -17851,20 +16857,6 @@
    "file": "fr1bq/fr1bq-03.pdf",
    "fileName": "Français 1BAC - 03 - La Boîte à merveilles  l'enfant au msid - Fiche de synthèse.pdf",
    "size": 171063
-  },
-  {
-   "id": "fr1bq-03-f",
-   "title": "1BAC • Fiche pédagogique – « La Boîte à merveilles » : l'enfant au msid",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 1 : Le récit autobiographique — « La Boîte à merveilles » d'Ahmed Sefrioui, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "« La Boîte à merveilles » : l'enfant au msid",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-03-f.pdf",
-   "fileName": "Français 1BAC - 03 - La Boîte à merveilles  l'enfant au msid - Fiche pédagogique.pdf",
-   "size": 161939
   },
   {
    "id": "fr1bq-03-w",
@@ -17895,20 +16887,6 @@
    "size": 171080
   },
   {
-   "id": "fr1bq-04-f",
-   "title": "1BAC • Fiche pédagogique – « La Boîte à merveilles » : le système des personnages",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 1 : Le récit autobiographique — « La Boîte à merveilles » d'Ahmed Sefrioui, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "« La Boîte à merveilles » : le système des personnages",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-04-f.pdf",
-   "fileName": "Français 1BAC - 04 - La Boîte à merveilles  le système des personnages - Fiche pédagogique.pdf",
-   "size": 162751
-  },
-  {
    "id": "fr1bq-04-w",
    "title": "1BAC • Fiche d'activités – « La Boîte à merveilles » : le système des personnages",
    "desc": "Fiche d'activités — Français, 1re année du Baccalauréat (toutes filières), Module 1 : Le récit autobiographique — « La Boîte à merveilles » d'Ahmed Sefrioui, semestre 1.",
@@ -17935,20 +16913,6 @@
    "file": "fr1bq/fr1bq-05.pdf",
    "fileName": "Français 1BAC - 05 - La Boîte à merveilles  le dénouement (chapitre XII) - Fiche de synthèse.pdf",
    "size": 178199
-  },
-  {
-   "id": "fr1bq-05-f",
-   "title": "1BAC • Fiche pédagogique – « La Boîte à merveilles » : le dénouement (chapitre XII)",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 1 : Le récit autobiographique — « La Boîte à merveilles » d'Ahmed Sefrioui, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "« La Boîte à merveilles » : le dénouement (chapitre XII)",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-05-f.pdf",
-   "fileName": "Français 1BAC - 05 - La Boîte à merveilles  le dénouement (chapitre XII) - Fiche pédagogique.pdf",
-   "size": 162903
   },
   {
    "id": "fr1bq-05-w",
@@ -17979,20 +16943,6 @@
    "size": 176715
   },
   {
-   "id": "fr1bq-06-f",
-   "title": "1BAC • Fiche pédagogique – Présentation d'« Antigone » : le mythe, l'auteur, la tragédie",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 2 : Le théâtre tragique — « Antigone » de Jean Anouilh, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "Présentation d'« Antigone » : le mythe, l'auteur, la tragédie",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-06-f.pdf",
-   "fileName": "Français 1BAC - 06 - Présentation d' Antigone  le mythe, l'auteur, la tragédi - Fiche pédagogique.pdf",
-   "size": 162647
-  },
-  {
    "id": "fr1bq-06-w",
    "title": "1BAC • Fiche d'activités – Présentation d'« Antigone » : le mythe, l'auteur, la tragédie",
    "desc": "Fiche d'activités — Français, 1re année du Baccalauréat (toutes filières), Module 2 : Le théâtre tragique — « Antigone » de Jean Anouilh, semestre 1.",
@@ -18019,20 +16969,6 @@
    "file": "fr1bq/fr1bq-07.pdf",
    "fileName": "Français 1BAC - 07 - Antigone  le Prologue - Fiche de synthèse.pdf",
    "size": 168343
-  },
-  {
-   "id": "fr1bq-07-f",
-   "title": "1BAC • Fiche pédagogique – « Antigone » : le Prologue",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 2 : Le théâtre tragique — « Antigone » de Jean Anouilh, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "« Antigone » : le Prologue",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-07-f.pdf",
-   "fileName": "Français 1BAC - 07 - Antigone  le Prologue - Fiche pédagogique.pdf",
-   "size": 161170
   },
   {
    "id": "fr1bq-07-w",
@@ -18063,20 +16999,6 @@
    "size": 170209
   },
   {
-   "id": "fr1bq-08-f",
-   "title": "1BAC • Fiche pédagogique – « Antigone » : la confrontation entre Antigone et Créon",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 2 : Le théâtre tragique — « Antigone » de Jean Anouilh, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "« Antigone » : la confrontation entre Antigone et Créon",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-08-f.pdf",
-   "fileName": "Français 1BAC - 08 - Antigone  la confrontation entre Antigone et Créon - Fiche pédagogique.pdf",
-   "size": 161266
-  },
-  {
    "id": "fr1bq-08-w",
    "title": "1BAC • Fiche d'activités – « Antigone » : la confrontation entre Antigone et Créon",
    "desc": "Fiche d'activités — Français, 1re année du Baccalauréat (toutes filières), Module 2 : Le théâtre tragique — « Antigone » de Jean Anouilh, semestre 1.",
@@ -18103,20 +17025,6 @@
    "file": "fr1bq/fr1bq-09.pdf",
    "fileName": "Français 1BAC - 09 - Antigone  le dénouement — la solitude de Créon - Fiche de synthèse.pdf",
    "size": 169172
-  },
-  {
-   "id": "fr1bq-09-f",
-   "title": "1BAC • Fiche pédagogique – « Antigone » : le dénouement — la solitude de Créon",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 2 : Le théâtre tragique — « Antigone » de Jean Anouilh, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "« Antigone » : le dénouement — la solitude de Créon",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-09-f.pdf",
-   "fileName": "Français 1BAC - 09 - Antigone  le dénouement — la solitude de Créon - Fiche pédagogique.pdf",
-   "size": 160527
   },
   {
    "id": "fr1bq-09-w",
@@ -18147,20 +17055,6 @@
    "size": 179380
   },
   {
-   "id": "fr1bq-11-f",
-   "title": "1BAC • Fiche pédagogique – Les figures de style (insistance, opposition, atténuation)",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 1 : Le récit autobiographique — « La Boîte à merveilles » d'Ahmed Sefrioui, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "Les figures de style (insistance, opposition, atténuation)",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-11-f.pdf",
-   "fileName": "Français 1BAC - 11 - Les figures de style (insistance, opposition, atténuation) - Fiche pédagogique.pdf",
-   "size": 172036
-  },
-  {
    "id": "fr1bq-11-w",
    "title": "1BAC • Fiche d'activités – Les figures de style (insistance, opposition, atténuation)",
    "desc": "Fiche d'activités — Français, 1re année du Baccalauréat (toutes filières), Module 1 : Le récit autobiographique — « La Boîte à merveilles » d'Ahmed Sefrioui, semestre 1.",
@@ -18187,20 +17081,6 @@
    "file": "fr1bq/fr1bq-12.pdf",
    "fileName": "Français 1BAC - 12 - Le discours rapporté (direct, indirect, indirect libre) - Fiche de synthèse.pdf",
    "size": 171077
-  },
-  {
-   "id": "fr1bq-12-f",
-   "title": "1BAC • Fiche pédagogique – Le discours rapporté (direct, indirect, indirect libre)",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 1 : Le récit autobiographique — « La Boîte à merveilles » d'Ahmed Sefrioui, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "Le discours rapporté (direct, indirect, indirect libre)",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-12-f.pdf",
-   "fileName": "Français 1BAC - 12 - Le discours rapporté (direct, indirect, indirect libre) - Fiche pédagogique.pdf",
-   "size": 170729
   },
   {
    "id": "fr1bq-12-w",
@@ -18231,20 +17111,6 @@
    "size": 172571
   },
   {
-   "id": "fr1bq-13-f",
-   "title": "1BAC • Fiche pédagogique – Champ lexical, dénotation et connotation",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 2 : Le théâtre tragique — « Antigone » de Jean Anouilh, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "Champ lexical, dénotation et connotation",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-13-f.pdf",
-   "fileName": "Français 1BAC - 13 - Champ lexical, dénotation et connotation - Fiche pédagogique.pdf",
-   "size": 164473
-  },
-  {
    "id": "fr1bq-13-w",
    "title": "1BAC • Fiche d'activités – Champ lexical, dénotation et connotation",
    "desc": "Fiche d'activités — Français, 1re année du Baccalauréat (toutes filières), Module 2 : Le théâtre tragique — « Antigone » de Jean Anouilh, semestre 1.",
@@ -18271,20 +17137,6 @@
    "file": "fr1bq/fr1bq-14.pdf",
    "fileName": "Français 1BAC - 14 - Les procédés argumentatifs types d'arguments et stratégies - Fiche de synthèse.pdf",
    "size": 177275
-  },
-  {
-   "id": "fr1bq-14-f",
-   "title": "1BAC • Fiche pédagogique – Les procédés argumentatifs : types d'arguments et stratégies",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 2 : Le théâtre tragique — « Antigone » de Jean Anouilh, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "Les procédés argumentatifs : types d'arguments et stratégies",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-14-f.pdf",
-   "fileName": "Français 1BAC - 14 - Les procédés argumentatifs types d'arguments et stratégies - Fiche pédagogique.pdf",
-   "size": 163633
   },
   {
    "id": "fr1bq-14-w",
@@ -18315,20 +17167,6 @@
    "size": 170452
   },
   {
-   "id": "fr1bq-21-f",
-   "title": "1BAC • Fiche pédagogique – Raconter un souvenir d'enfance",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 1 : Le récit autobiographique — « La Boîte à merveilles » d'Ahmed Sefrioui, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "Raconter un souvenir d'enfance",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-21-f.pdf",
-   "fileName": "Français 1BAC - 21 - Raconter un souvenir d'enfance - Fiche pédagogique.pdf",
-   "size": 159753
-  },
-  {
    "id": "fr1bq-21-w",
    "title": "1BAC • Fiche d'activités – Raconter un souvenir d'enfance",
    "desc": "Fiche d'activités — Français, 1re année du Baccalauréat (toutes filières), Module 1 : Le récit autobiographique — « La Boîte à merveilles » d'Ahmed Sefrioui, semestre 1.",
@@ -18355,20 +17193,6 @@
    "file": "fr1bq/fr1bq-22.pdf",
    "fileName": "Français 1BAC - 22 - Rédiger un texte argumentatif (format de l'examen régional) - Fiche de synthèse.pdf",
    "size": 170210
-  },
-  {
-   "id": "fr1bq-22-f",
-   "title": "1BAC • Fiche pédagogique – Rédiger un texte argumentatif (format de l'examen régional)",
-   "desc": "Fiche pédagogique — Français, 1re année du Baccalauréat (toutes filières), Module 2 : Le théâtre tragique — « Antigone » de Jean Anouilh, semestre 1.",
-   "type": "jathatha",
-   "subjectId": "french",
-   "levelId": "1bac",
-   "lesson": "Rédiger un texte argumentatif (format de l'examen régional)",
-   "semester": 1,
-   "free": false,
-   "file": "fr1bq/fr1bq-22-f.pdf",
-   "fileName": "Français 1BAC - 22 - Rédiger un texte argumentatif (format de l'examen régional) - Fiche pédagogique.pdf",
-   "size": 160878
   },
   {
    "id": "fr1bq-22-w",
@@ -22862,6 +21686,342 @@
   {
    "token": "arold-ar2bl-2026-12-12",
    "prefix": "ar2bl-"
+  },
+  {
+   "token": "old-fr1ac-s1-01-f-2026-12-12",
+   "prefix": "fr1ac-s1-01-f"
+  },
+  {
+   "token": "old-fr1ac-s1-02-f-2026-12-12",
+   "prefix": "fr1ac-s1-02-f"
+  },
+  {
+   "token": "old-fr1ac-s1-03-f-2026-12-12",
+   "prefix": "fr1ac-s1-03-f"
+  },
+  {
+   "token": "old-fr1ac-s1-04-f-2026-12-12",
+   "prefix": "fr1ac-s1-04-f"
+  },
+  {
+   "token": "old-fr1ac-s1-05-f-2026-12-12",
+   "prefix": "fr1ac-s1-05-f"
+  },
+  {
+   "token": "old-fr1ac-s1-06-f-2026-12-12",
+   "prefix": "fr1ac-s1-06-f"
+  },
+  {
+   "token": "old-fr1ac-s1-07-f-2026-12-12",
+   "prefix": "fr1ac-s1-07-f"
+  },
+  {
+   "token": "old-fr1ac-s1-08-f-2026-12-12",
+   "prefix": "fr1ac-s1-08-f"
+  },
+  {
+   "token": "old-fr1ac-s1-09-f-2026-12-12",
+   "prefix": "fr1ac-s1-09-f"
+  },
+  {
+   "token": "old-fr1ac-s1-10-f-2026-12-12",
+   "prefix": "fr1ac-s1-10-f"
+  },
+  {
+   "token": "old-fr1ac-s1-11-f-2026-12-12",
+   "prefix": "fr1ac-s1-11-f"
+  },
+  {
+   "token": "old-fr1ac-s1-12-f-2026-12-12",
+   "prefix": "fr1ac-s1-12-f"
+  },
+  {
+   "token": "old-fr1ac-s1-13-f-2026-12-12",
+   "prefix": "fr1ac-s1-13-f"
+  },
+  {
+   "token": "old-fr1ac-s1-14-f-2026-12-12",
+   "prefix": "fr1ac-s1-14-f"
+  },
+  {
+   "token": "old-fr2ac-s1-01-f-2026-12-12",
+   "prefix": "fr2ac-s1-01-f"
+  },
+  {
+   "token": "old-fr2ac-s1-02-f-2026-12-12",
+   "prefix": "fr2ac-s1-02-f"
+  },
+  {
+   "token": "old-fr2ac-s1-03-f-2026-12-12",
+   "prefix": "fr2ac-s1-03-f"
+  },
+  {
+   "token": "old-fr2ac-s1-04-f-2026-12-12",
+   "prefix": "fr2ac-s1-04-f"
+  },
+  {
+   "token": "old-fr2ac-s1-05-f-2026-12-12",
+   "prefix": "fr2ac-s1-05-f"
+  },
+  {
+   "token": "old-fr2ac-s1-06-f-2026-12-12",
+   "prefix": "fr2ac-s1-06-f"
+  },
+  {
+   "token": "old-fr2ac-s1-07-f-2026-12-12",
+   "prefix": "fr2ac-s1-07-f"
+  },
+  {
+   "token": "old-fr2ac-s1-08-f-2026-12-12",
+   "prefix": "fr2ac-s1-08-f"
+  },
+  {
+   "token": "old-fr2ac-s1-09-f-2026-12-12",
+   "prefix": "fr2ac-s1-09-f"
+  },
+  {
+   "token": "old-fr2ac-s1-10-f-2026-12-12",
+   "prefix": "fr2ac-s1-10-f"
+  },
+  {
+   "token": "old-fr2ac-s1-11-f-2026-12-12",
+   "prefix": "fr2ac-s1-11-f"
+  },
+  {
+   "token": "old-fr2ac-s1-12-f-2026-12-12",
+   "prefix": "fr2ac-s1-12-f"
+  },
+  {
+   "token": "old-fr3ac-s1-01-f-2026-12-12",
+   "prefix": "fr3ac-s1-01-f"
+  },
+  {
+   "token": "old-fr3ac-s1-02-f-2026-12-12",
+   "prefix": "fr3ac-s1-02-f"
+  },
+  {
+   "token": "old-fr3ac-s1-03-f-2026-12-12",
+   "prefix": "fr3ac-s1-03-f"
+  },
+  {
+   "token": "old-fr3ac-s1-04-f-2026-12-12",
+   "prefix": "fr3ac-s1-04-f"
+  },
+  {
+   "token": "old-fr3ac-s1-05-f-2026-12-12",
+   "prefix": "fr3ac-s1-05-f"
+  },
+  {
+   "token": "old-fr3ac-s1-06-f-2026-12-12",
+   "prefix": "fr3ac-s1-06-f"
+  },
+  {
+   "token": "old-fr3ac-s1-07-f-2026-12-12",
+   "prefix": "fr3ac-s1-07-f"
+  },
+  {
+   "token": "old-fr3ac-s1-08-f-2026-12-12",
+   "prefix": "fr3ac-s1-08-f"
+  },
+  {
+   "token": "old-fr3ac-s1-09-f-2026-12-12",
+   "prefix": "fr3ac-s1-09-f"
+  },
+  {
+   "token": "old-fr3ac-s1-10-f-2026-12-12",
+   "prefix": "fr3ac-s1-10-f"
+  },
+  {
+   "token": "old-frtc-s1-01-f-2026-12-12",
+   "prefix": "frtc-s1-01-f"
+  },
+  {
+   "token": "old-frtc-s1-02-f-2026-12-12",
+   "prefix": "frtc-s1-02-f"
+  },
+  {
+   "token": "old-frtc-s1-03-f-2026-12-12",
+   "prefix": "frtc-s1-03-f"
+  },
+  {
+   "token": "old-frtc-s1-04-f-2026-12-12",
+   "prefix": "frtc-s1-04-f"
+  },
+  {
+   "token": "old-frtc-s1-05-f-2026-12-12",
+   "prefix": "frtc-s1-05-f"
+  },
+  {
+   "token": "old-frtc-s1-06-f-2026-12-12",
+   "prefix": "frtc-s1-06-f"
+  },
+  {
+   "token": "old-frtc-s1-07-f-2026-12-12",
+   "prefix": "frtc-s1-07-f"
+  },
+  {
+   "token": "old-frtc-s1-08-f-2026-12-12",
+   "prefix": "frtc-s1-08-f"
+  },
+  {
+   "token": "old-fr1bac-s1-01-f-2026-12-12",
+   "prefix": "fr1bac-s1-01-f"
+  },
+  {
+   "token": "old-fr1bac-s1-02-f-2026-12-12",
+   "prefix": "fr1bac-s1-02-f"
+  },
+  {
+   "token": "old-fr1bac-s1-03-f-2026-12-12",
+   "prefix": "fr1bac-s1-03-f"
+  },
+  {
+   "token": "old-fr1bac-s1-04-f-2026-12-12",
+   "prefix": "fr1bac-s1-04-f"
+  },
+  {
+   "token": "old-fr1bac-s1-05-f-2026-12-12",
+   "prefix": "fr1bac-s1-05-f"
+  },
+  {
+   "token": "old-fr1bac-s1-06-f-2026-12-12",
+   "prefix": "fr1bac-s1-06-f"
+  },
+  {
+   "token": "old-fr1bac-s1-07-f-2026-12-12",
+   "prefix": "fr1bac-s1-07-f"
+  },
+  {
+   "token": "old-fr1bac-s1-08-f-2026-12-12",
+   "prefix": "fr1bac-s1-08-f"
+  },
+  {
+   "token": "old-frtcq-01-f-2026-12-12",
+   "prefix": "frtcq-01-f"
+  },
+  {
+   "token": "old-frtcq-02-f-2026-12-12",
+   "prefix": "frtcq-02-f"
+  },
+  {
+   "token": "old-frtcq-03-f-2026-12-12",
+   "prefix": "frtcq-03-f"
+  },
+  {
+   "token": "old-frtcq-04-f-2026-12-12",
+   "prefix": "frtcq-04-f"
+  },
+  {
+   "token": "old-frtcq-05-f-2026-12-12",
+   "prefix": "frtcq-05-f"
+  },
+  {
+   "token": "old-frtcq-06-f-2026-12-12",
+   "prefix": "frtcq-06-f"
+  },
+  {
+   "token": "old-frtcq-07-f-2026-12-12",
+   "prefix": "frtcq-07-f"
+  },
+  {
+   "token": "old-frtcq-08-f-2026-12-12",
+   "prefix": "frtcq-08-f"
+  },
+  {
+   "token": "old-frtcq-11-f-2026-12-12",
+   "prefix": "frtcq-11-f"
+  },
+  {
+   "token": "old-frtcq-12-f-2026-12-12",
+   "prefix": "frtcq-12-f"
+  },
+  {
+   "token": "old-frtcq-13-f-2026-12-12",
+   "prefix": "frtcq-13-f"
+  },
+  {
+   "token": "old-frtcq-14-f-2026-12-12",
+   "prefix": "frtcq-14-f"
+  },
+  {
+   "token": "old-frtcq-15-f-2026-12-12",
+   "prefix": "frtcq-15-f"
+  },
+  {
+   "token": "old-frtcq-16-f-2026-12-12",
+   "prefix": "frtcq-16-f"
+  },
+  {
+   "token": "old-frtcq-21-f-2026-12-12",
+   "prefix": "frtcq-21-f"
+  },
+  {
+   "token": "old-frtcq-22-f-2026-12-12",
+   "prefix": "frtcq-22-f"
+  },
+  {
+   "token": "old-frtcq-23-f-2026-12-12",
+   "prefix": "frtcq-23-f"
+  },
+  {
+   "token": "old-fr1bq-01-f-2026-12-12",
+   "prefix": "fr1bq-01-f"
+  },
+  {
+   "token": "old-fr1bq-02-f-2026-12-12",
+   "prefix": "fr1bq-02-f"
+  },
+  {
+   "token": "old-fr1bq-03-f-2026-12-12",
+   "prefix": "fr1bq-03-f"
+  },
+  {
+   "token": "old-fr1bq-04-f-2026-12-12",
+   "prefix": "fr1bq-04-f"
+  },
+  {
+   "token": "old-fr1bq-05-f-2026-12-12",
+   "prefix": "fr1bq-05-f"
+  },
+  {
+   "token": "old-fr1bq-06-f-2026-12-12",
+   "prefix": "fr1bq-06-f"
+  },
+  {
+   "token": "old-fr1bq-07-f-2026-12-12",
+   "prefix": "fr1bq-07-f"
+  },
+  {
+   "token": "old-fr1bq-08-f-2026-12-12",
+   "prefix": "fr1bq-08-f"
+  },
+  {
+   "token": "old-fr1bq-09-f-2026-12-12",
+   "prefix": "fr1bq-09-f"
+  },
+  {
+   "token": "old-fr1bq-11-f-2026-12-12",
+   "prefix": "fr1bq-11-f"
+  },
+  {
+   "token": "old-fr1bq-12-f-2026-12-12",
+   "prefix": "fr1bq-12-f"
+  },
+  {
+   "token": "old-fr1bq-13-f-2026-12-12",
+   "prefix": "fr1bq-13-f"
+  },
+  {
+   "token": "old-fr1bq-14-f-2026-12-12",
+   "prefix": "fr1bq-14-f"
+  },
+  {
+   "token": "old-fr1bq-21-f-2026-12-12",
+   "prefix": "fr1bq-21-f"
+  },
+  {
+   "token": "old-fr1bq-22-f-2026-12-12",
+   "prefix": "fr1bq-22-f"
   }
  ]
 }
