@@ -1,4 +1,4 @@
-import { sitePage, sitemap, homeLinks } from './site.js';
+import { sitePage, sitemap, homeLinks, lessonsPage } from './site.js';
 // منصة دروسي — Cloudflare Worker (ملف واحد)
 // يحتاج: مخزن KV مربوط باسم DB. المتغيران ADMIN_PASSWORD و SECRET اختياريان.
 
@@ -976,11 +976,11 @@ function kvStore(kv) {
   };
 }
 
-function page(cfg) {
+function page(cfg, inApp) {
   const s = (cfg && cfg.site) || defaultCfg().site;
   const e = x => String(x || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
   const head = '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">'
-    + '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE_CLIENT + '" crossorigin="anonymous"></script>'
+    + (inApp ? '' : '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE_CLIENT + '" crossorigin="anonymous"></script>')
     + '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">'
     + '<meta name="description" content="' + e(s.tagline) + '">'
     + '<meta property="og:title" content="' + e(s.name === 'منصة الإسلاميات' ? defaultCfg().site.name : s.name) + '"><meta property="og:description" content="' + e(s.tagline) + '">'
@@ -1014,6 +1014,10 @@ export default {
     }
     if (url.pathname === '/google0932f4c3452bbd1b.html') {
       return new Response('google-site-verification: google0932f4c3452bbd1b.html', { headers: { 'content-type': 'text/html; charset=utf-8' } });
+    }
+    if (url.pathname === '/fonts/warsh.woff2' && env.ASSETS) {
+      const r = await env.ASSETS.fetch(new Request('https://assets.local/fonts/warsh.woff2'));
+      return new Response(r.body, { status: r.status, headers: { 'content-type': 'font/woff2', 'cache-control': 'public, max-age=31536000, immutable' } });
     }
     if (url.pathname === '/ads.txt') {
       return new Response(ADS_TXT, { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
@@ -1052,11 +1056,15 @@ export default {
     if (url.pathname === '/icon.svg') return new Response(ICON_SVG, { headers: { 'content-type': 'image/svg+xml', 'cache-control': 'public, max-age=86400' } });
     if (url.pathname === '/robots.txt') return new Response('User-agent: *\nDisallow: /api/\n\nSitemap: ' + url.origin + '/sitemap.xml\n', { headers: { 'content-type': 'text/plain' } });
     if (url.pathname === '/sitemap.xml') return new Response(sitemap(url.origin), { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
+    // تطبيق أندرويد (WebView) لا تُعرض فيه إعلانات AdSense: سياسة جوجل لا تسمح بها في WebView عادي
+    const inApp = /DorossiApp\//.test(request.headers.get('user-agent') || '');
+    const ADS = inApp ? '' : ADSENSE_CLIENT;
     if (request.method === 'GET') {
-      const sp = sitePage(url.pathname, url.origin, ADSENSE_CLIENT);
-      if (sp) return new Response(sp, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=600' } });
+      const sp = sitePage(url.pathname, url.origin, ADS) || (url.pathname.startsWith('/lessons') ? await lessonsPage(url.pathname, url.origin, ADS, env) : null);
+      if (sp) return new Response(sp, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=600', vary: 'User-Agent' } });
+      if (url.pathname.startsWith('/lessons/')) return new Response(null, { status: 301, headers: { location: '/lessons' } });
     }
 
-    return new Response(page(cfg), { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache' } });
+    return new Response(page(cfg, inApp), { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache' } });
   }
 };
