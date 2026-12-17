@@ -37,7 +37,11 @@ footer{background:var(--bar);color:#ECFDF5;margin-top:30px;font-size:.92rem}foot
 .ad{margin:18px 0;min-height:90px}
 @font-face{font-family:"KFWarsh";src:url(/fonts/warsh.woff2) format("woff2");font-display:swap}
 .q{font-family:"KFWarsh","Amiri Quran","Noto Naskh Arabic",serif;font-size:1.15em;line-height:2.2;color:#064E3B;font-size:1.4em}
-.tw td:empty{border-top-color:transparent}.tw{overflow-x:auto;margin:14px 0}.tw table{border-collapse:collapse;width:100%}.tw td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;background:#FBFDFC}
+.tw td:empty{border-top-color:transparent}.cov{margin:18px 0}.cov svg{width:100%;height:auto;display:block}
+.mm{margin:24px 0;padding:18px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,#F0FDF4,#fff)}.mm-c{width:max-content;max-width:90%;margin:0 auto 18px;background:#064E3B;color:#fff;font-weight:700;font-size:1.15rem;padding:12px 26px;border-radius:99px;box-shadow:0 6px 18px rgba(6,78,59,.25);position:relative}.mm-c:after{content:"";position:absolute;left:50%;bottom:-18px;height:18px;border-right:2px dashed #94A3B8}
+.mm-b{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;border-top:2px dashed #94A3B8;padding-top:16px}.mm-n{background:#fff;border:2px solid var(--c);border-radius:14px;padding:10px 12px}.mm-n b{display:block;color:#fff;background:var(--c);margin:-10px -12px 8px;padding:8px 12px;border-radius:11px 11px 0 0}.mm-n ul{margin:0;padding-inline-start:18px}.mm-n li::marker{color:var(--c)}.mm figcaption,.inf figcaption{text-align:center;color:var(--muted);font-size:.85rem;margin-top:10px}
+.inf{margin:24px 0;padding:18px;border-radius:18px;background:#FFFBEB;border:1px solid #FDE68A}.inf-t{font-weight:700;font-size:1.1rem;margin-bottom:12px;color:#92400E}.inf ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}.inf li{background:#fff;border-radius:14px;padding:12px;border-top:4px solid var(--c)}.inf li span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--c);color:#fff;font-weight:700;margin-inline-end:8px}.inf li p{margin:6px 0 0;font-size:.95rem}
+.tw{overflow-x:auto;margin:14px 0}.tw table{border-collapse:collapse;width:100%}.tw td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;background:#FBFDFC}
 article h2{color:var(--primary)}.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.meta span{background:var(--ok-soft);color:var(--ok);border-radius:99px;padding:2px 12px;font-size:.85rem;font-weight:600}
 .cta{background:var(--gold-soft);border:1px solid #F5D27A;border-radius:14px;padding:16px 18px;margin:20px 0}.lv{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.lv a{background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:6px 14px;text-decoration:none;font-weight:600}
 [dir=ltr] article,article.ltr{direction:ltr;text-align:left}
@@ -65,14 +69,19 @@ function layout({ title, desc, path, body, origin, jsonld }) {
 }
 let SITE_ADS = '';
 
-const CATS = [...new Set(SITE.articles.map(a => a.cat))];
+// المقالات المجدولة لا تظهر قبل تاريخ نشرها (يُحسب التاريخ عند كل طلب)
+const today = () => new Date().toISOString().slice(0, 10);
+const PUB = () => { const t = today(); return SITE.articles.filter(a => !a.date || a.date <= t).sort((x, y) => (y.date || '').localeCompare(x.date || '')); };
+const fmtDate = d => { const m = ['يناير','فبراير','مارس','أبريل','ماي','يونيو','يوليوز','غشت','شتنبر','أكتوبر','نونبر','دجنبر']; const [y, mo, da] = d.split('-'); return +da + ' ' + m[+mo - 1] + ' ' + y; };
 
 function blogIndex() {
   let b = '<p class="crumb"><a href="/">الرئيسية</a> › المقالات</p><h1>مقالات تربوية للأستاذ</h1>'
     + '<p class="lead">مقالات عملية في تدبير القسم والزمن، وطرق التدريس الحديثة وكيفية تنزيلها في القسم المغربي، بأمثلة واقعية مبسطة.</p>';
-  for (const c of CATS) {
+  const P = PUB();
+  b += '<h2 class="sec">أحدث المقالات</h2><div class="grid">' + P.slice(0, 3).map(a => '<a class="tile" href="/blog/' + a.slug + '"><span class="tag">' + fmtDate(a.date) + '</span><h3>' + e(a.title) + '</h3><p>' + e(a.desc) + '</p></a>').join('') + '</div>';
+  for (const c of [...new Set(P.map(a => a.cat))]) {
     b += '<h2 class="sec">' + e(c) + '</h2><div class="grid">'
-      + SITE.articles.filter(a => a.cat === c).map(a => '<a class="tile" href="/blog/' + a.slug + '"><h3>' + e(a.title) + '</h3><p>' + e(a.desc) + '</p></a>').join('') + '</div>';
+      + P.filter(a => a.cat === c).map(a => '<a class="tile" href="/blog/' + a.slug + '"><h3>' + e(a.title) + '</h3><p>' + e(a.desc) + '</p></a>').join('') + '</div>';
   }
   b += '<h2 class="sec">ألعاب تعليمية في الثقافة العامة</h2><div class="grid">'
     + SITE.games.map(g => '<a class="tile" href="/games/' + g.slug + '"><span class="tag">لعبة + مقال</span><h3>' + e(g.title) + '</h3><p>' + e(g.desc) + '</p></a>').join('') + '</div>';
@@ -80,12 +89,13 @@ function blogIndex() {
 }
 
 function articlePage(a, origin) {
-  const rel = SITE.articles.filter(x => x.cat === a.cat && x.slug !== a.slug).slice(0, 3);
+  const P = PUB(); let rel = P.filter(x => x.cat === a.cat && x.slug !== a.slug).slice(0, 3);
+  if (rel.length < 3) rel = rel.concat(P.filter(x => x.cat !== a.cat).slice(0, 3 - rel.length));
   const b = '<p class="crumb"><a href="/">الرئيسية</a> › <a href="/blog">المقالات</a> › ' + e(a.cat) + '</p>'
     + '<article><span class="tag">' + e(a.cat) + '</span><h1>' + e(a.title) + '</h1><p class="lead">' + e(a.desc) + '</p>'
-    + '<p class="lead" style="font-size:.9rem">بقلم: الأستاذ حسن مروان</p>' + a.body + '</article>'
+    + '<p class="lead" style="font-size:.9rem">بقلم: الأستاذ حسن مروان' + (a.date ? ' · نُشر في ' + fmtDate(a.date) : '') + '</p>' + (a.cover || '') + a.body + '</article>'
     + '<h2 class="sec">مقالات ذات صلة</h2><div class="grid">' + rel.map(x => '<a class="tile" href="/blog/' + x.slug + '"><h3>' + e(x.title) + '</h3><p>' + e(x.desc) + '</p></a>').join('') + '</div>';
-  return { title: a.title, desc: a.desc, body: b, jsonld: { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.desc, inLanguage: 'ar', author: { '@type': 'Person', name: 'حسن مروان' }, publisher: { '@type': 'Organization', name: NAME }, mainEntityOfPage: origin + '/blog/' + a.slug } };
+  return { title: a.title, desc: a.desc, body: b, jsonld: { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.desc, inLanguage: 'ar', datePublished: a.date, dateModified: a.date, author: { '@type': 'Person', name: 'حسن مروان' }, publisher: { '@type': 'Organization', name: NAME }, mainEntityOfPage: origin + '/blog/' + a.slug } };
 }
 
 function gamesIndex() {
@@ -127,9 +137,11 @@ export function sitemap(origin) {
   const lv = [];
   for (const l in LEVELS) { if (L.some(x => x.level === l)) lv.push('/lessons/level/' + l); for (const s in SUBJECTS) if (L.some(x => x.level === l && x.subject === s)) lv.push('/lessons/level/' + l + '/' + s); }
   const u = ['/', '/lessons', '/blog', '/games', '/about', '/privacy', '/terms', '/contact']
-    .concat(lv, L.map(x => '/lessons/' + x.id), SITE.articles.map(a => '/blog/' + a.slug), SITE.games.map(g => '/games/' + g.slug));
+    .concat(lv, L.map(x => '/lessons/' + x.id), SITE.games.map(g => '/games/' + g.slug));
+  const art = PUB();
   return '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-    + u.map(p => '<url><loc>' + origin + p + '</loc><lastmod>' + UPDATED + '</lastmod></url>').join('') + '</urlset>';
+    + u.map(p => '<url><loc>' + origin + p + '</loc><lastmod>' + UPDATED + '</lastmod></url>').join('')
+    + art.map(a => '<url><loc>' + origin + '/blog/' + a.slug + '</loc><lastmod>' + (a.date || UPDATED) + '</lastmod></url>').join('') + '</urlset>';
 }
 
 
@@ -209,7 +221,7 @@ export function homeLinks() {
     + '<p>تُقرأ <a href="/lessons">ملخصات الدروس</a> (' + L.length + ' ملخصا) مجانا ودون تسجيل، وتتضمن أهداف الدرس، والمفاهيم والقواعد التي يجب حفظها، وتمارين تطبيقية مع الحل. كما ننشر <a href="/blog">مقالات تربوية</a> للأساتذة في تدبير القسم وطرق التدريس، و<a href="/games">ألعابا تعليمية</a> تسبقها مقالات مبسطة.</p>'
     + '<h2 style="font-size:1.3rem">تصفح الدروس حسب المستوى</h2><p>' + Object.keys(LEVELS).map(lv => '<a href="/lessons/level/' + lv + '">' + e(LEVELS[lv]) + '</a> (' + L.filter(x => x.level === lv).length + ')').join(' · ') + '</p>'
     + '<h2 style="font-size:1.3rem">من ملخصات الدروس</h2><ul>' + latest.map(x => '<li><a href="/lessons/' + x.id + '">' + e(x.title) + '</a> — ' + e(SUBJECTS[x.subject]) + '، ' + e(LEVELS[x.level]) + '</li>').join('') + '</ul>'
-    + '<h2 style="font-size:1.3rem">من مقالات المنصة</h2><ul>' + SITE.articles.map(a => '<li><a href="/blog/' + a.slug + '">' + e(a.title) + '</a></li>').join('') + '</ul>'
+    + '<h2 style="font-size:1.3rem">أحدث مقالات المنصة</h2><ul>' + PUB().slice(0, 8).map(a => '<li><a href="/blog/' + a.slug + '">' + e(a.title) + '</a></li>').join('') + '</ul>'
     + '<h2 style="font-size:1.3rem">ألعاب تعليمية</h2><ul>' + SITE.games.map(g => '<li><a href="/games/' + g.slug + '">' + e(g.title) + '</a></li>').join('') + '</ul>'
     + '<p><a href="/about">من نحن</a> · <a href="/privacy">سياسة الخصوصية</a> · <a href="/terms">شروط الاستخدام</a> · <a href="/contact">اتصل بنا</a></p></section>';
 }
@@ -219,7 +231,7 @@ export function sitePage(path, origin, adsClient) {
   const p = decodeURIComponent(path.replace(/\/+$/, '')) || '/';
   let r = null;
   if (p === '/blog') r = blogIndex();
-  else if (p.startsWith('/blog/')) { const a = SITE.articles.find(x => x.slug === p.slice(6)); if (a) r = articlePage(a, origin); }
+  else if (p.startsWith('/blog/')) { const a = PUB().find(x => x.slug === p.slice(6)); if (a) r = articlePage(a, origin); }
   else if (p === '/games') r = gamesIndex();
   else if (p.startsWith('/games/')) { const g = SITE.games.find(x => x.slug === p.slice(7)); if (g) r = gamePage(g); }
   else if (['/about', '/privacy', '/terms', '/contact'].includes(p)) r = staticPage(p.slice(1));
